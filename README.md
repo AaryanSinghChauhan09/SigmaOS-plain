@@ -1,6 +1,6 @@
 # Sigmaos Plain
 
-> Forked from SigmaOS (MIT). See `SIGMAOS_FORK.md`.
+> SigmaOS component`SIGMAOS_FORK.md`.
 
 ![Plain editing hypr/bindings.lua, its folder's files beside it](docs/plain.png)
 

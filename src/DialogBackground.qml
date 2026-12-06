@@ -1,7 +1,7 @@
 import QtQuick
 
 // Every dialog's panel: the theme's background, a quiet border, and the
-// corners Hyprland gives windows (sharp on Omarchy's default).
+// corners Hyprland gives windows (sharp on SigmaOS's default).
 Rectangle {
     color: theme.background
     border.width: 1

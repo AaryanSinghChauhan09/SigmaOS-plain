@@ -39,7 +39,7 @@ ApplicationWindow {
         id: settings
         location: StandardPaths.writableLocation(StandardPaths.ConfigLocation) + "/plain/settings.conf"
         // Px above or below the desktop's text size, so the editor keeps
-        // following Omarchy's Text size slider after Ctrl+Plus or Ctrl+Minus.
+        // following SigmaOS's Text size slider after Ctrl+Plus or Ctrl+Minus.
         property int zoom: 0
         property bool wrap: true
     }

@@ -1,4 +1,4 @@
-// plain — Omarchy's text editor for config files: conventional keys, the
+// plain — SigmaOS's text editor for config files: conventional keys, the
 // theme's colors, and saves that never damage a file.
 
 #include <QDir>
@@ -58,7 +58,7 @@ int main(int argc, char *argv[]) {
     app.setDesktopFileName("plain");
     app.setWindowIcon(QIcon::fromTheme("plain"));
 
-    // Omarchy points fontconfig's monospace at the font picked in its menu,
+    // SigmaOS points fontconfig's monospace at the font picked in its menu,
     // so asking for "monospace" follows the user's choice.
     QFont font("monospace");
     font.setStyleHint(QFont::Monospace);
@@ -66,7 +66,7 @@ int main(int argc, char *argv[]) {
     QQuickStyle::setStyle("Material");
 
     // Installed before anything is translated, and every qsTr() binding is
-    // re-evaluated when the Omarchy language changes.
+    // re-evaluated when the SigmaOS language changes.
     Translator translator;
     app.installTranslator(&translator);
 

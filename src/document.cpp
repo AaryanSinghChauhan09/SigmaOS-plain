@@ -61,7 +61,7 @@ QString groupName(gid_t gid) {
 }
 
 Document::Document(QObject *parent) : QObject(parent) {
-    // Editors and Omarchy's scripts replace files rather than writing into
+    // Editors and SigmaOS's scripts replace files rather than writing into
     // them, which drops the watch; the debounce collapses the burst and
     // diskChanged() re-arms it.
     m_debounce.setSingleShot(true);

@@ -8,7 +8,7 @@
 #include <QProcess>
 #include <QTimer>
 
-// The Omarchy palette, Hyprland's rounding and the desktop's text size,
+// The SigmaOS palette, Hyprland's rounding and the desktop's text size,
 // followed live. Syntax colors come from the palette, so it reads the whole
 // colors.toml rather than only the accent, and the Material style flips with
 // the theme's light or dark mode.

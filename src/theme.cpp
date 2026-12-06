@@ -13,7 +13,7 @@
 
 namespace {
 
-// Used when Omarchy isn't installed: a neutral dark surface with Omarchy's
+// Used when SigmaOS isn't installed: a neutral dark surface with SigmaOS's
 // fallback yellow accent, so the app still reads well on its own.
 const QHash<QString, QColor> &fallbackColors() {
     static const QHash<QString, QColor> colors{
@@ -55,7 +55,7 @@ Theme::Theme(const QString &directory, QObject *parent, const QString &hyprctl, 
 
     // Corners follow Hyprland's effective rounding, which themes and personal
     // overrides can both set, so ask hyprctl rather than reading its config.
-    // Without Hyprland the corners stay sharp, like Omarchy's default.
+    // Without Hyprland the corners stay sharp, like SigmaOS's default.
     m_hyprctl = !hyprctl.isEmpty() ? hyprctl
               : directory.isEmpty() && !qEnvironmentVariableIsEmpty("HYPRLAND_INSTANCE_SIGNATURE")
                   ? QStandardPaths::findExecutable("hyprctl") : QString();
@@ -189,7 +189,7 @@ void Theme::reload() {
 
     // A theme switch replaces symlinks and files, so watch the parents too and
     // re-arm after every change. Watching the nearest existing ancestor means
-    // installing Omarchy later works without restarting the app.
+    // installing SigmaOS later works without restarting the app.
     QString ancestor = m_directory;
     while (!QFileInfo::exists(ancestor) && ancestor != "/")
         ancestor = QFileInfo(ancestor).absolutePath();
@@ -202,7 +202,7 @@ void Theme::reload() {
             m_watcher.addPath(path);
 
     // The user's override wins, then the theme's, then the shell's default,
-    // the same order the Omarchy shell resolves it in.
+    // the same order the SigmaOS shell resolves it in.
     int textSize = readBaseSize(m_shellConfig);
     if (textSize <= 0)
         textSize = readBaseSize(m_directory + "/theme/shell.toml");

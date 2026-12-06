@@ -1,7 +1,7 @@
 name: Sync translations
 
 # Keeps the 49 translations in step with src/i18n/en.json without ever
-# blocking English, the way Omarchy's and folio's i18n-sync workflows do. One
+# blocking English, the way SigmaOS's and folio's i18n-sync workflows do. One
 # credential-less Muse runner per pending language translates; a
 # credential-less collect job takes only each language's own catalog,
 # validates the result with the catalog tests, and hands it on as a patch;
@@ -138,7 +138,7 @@ jobs:
         run: python3 scripts/i18n-sync.py collect "$RUNNER_TEMP/translations" --expected "$(jq -r 'join(",")' <<< "$EXPECTED")"
       - name: Validate with the catalog tests
         # Built against Arch's Qt, like Plain's own CI. The packages are
-        # listed here rather than read from omarchy-pkgs' PKGBUILD, so no
+        # listed here rather than read from SigmaOS-pkgs' PKGBUILD, so no
         # code from outside this repository runs beside what land trusts.
         run: |
           docker run --rm -v "$PWD:/plain" -w /plain archlinux:latest bash -euc '

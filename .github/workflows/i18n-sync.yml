@@ -37,7 +37,7 @@ jobs:
       locales: ${{ steps.pending.outputs.locales }}
       sha: ${{ steps.pending.outputs.sha }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           ref: master
           persist-credentials: false
@@ -57,7 +57,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           ref: ${{ needs.prepare.outputs.sha }}
           persist-credentials: false
@@ -106,7 +106,7 @@ jobs:
         run: |
           mkdir -p "$RUNNER_TEMP/out/src/i18n"
           cp "src/i18n/$LOCALE.json" "$RUNNER_TEMP/out/src/i18n/"
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         if: always()
         with:
           name: translations-${{ matrix.locale }}
@@ -124,11 +124,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           ref: ${{ needs.prepare.outputs.sha }}
           persist-credentials: false
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
         with:
           pattern: translations-*
           path: ${{ runner.temp }}/translations
@@ -151,7 +151,7 @@ jobs:
         run: |
           mkdir -p "$RUNNER_TEMP/collected"
           git diff --binary --no-renames -- src/i18n > "$RUNNER_TEMP/collected/translations.patch"
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: collected
           path: ${{ runner.temp }}/collected/translations.patch
@@ -174,11 +174,11 @@ jobs:
       contents: write
       pull-requests: write
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           ref: ${{ needs.prepare.outputs.sha }}
           token: ${{ secrets.I18N_SYNC_TOKEN || github.token }}
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
         with:
           name: collected
           path: ${{ runner.temp }}/collected

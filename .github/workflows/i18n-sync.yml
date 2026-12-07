@@ -14,7 +14,7 @@ name: Sync translations
 # the bot that opens and merges the pull request.
 on:
   push:
-    branches: [master]
+    branches: [master, main]
     paths:
       - 'src/i18n/en.json'
   workflow_dispatch:

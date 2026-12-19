@@ -1,6 +1,6 @@
 ---
 name: sigmaos-plain-maintenance
-description: Maintain SigmaOS-plain (sigmaos): Maintain SigmaOS-plain implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-plain (sigmaos): Maintain SigmaOS-plain implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-plain Maintenance & Parity Skill

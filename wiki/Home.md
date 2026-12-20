@@ -1,6 +1,6 @@
 # SigmaOS-plain
 
-SigmaOS -plain component.
+Plaintext notes vault — tags, wiki-links, backlinks, and search (omacom/plain port).
 
 ## Overview
 

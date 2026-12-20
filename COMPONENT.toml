@@ -1,5 +1,6 @@
 [component]
 name = "plain"
+description = "Plaintext notes vault — tags, wiki-links, backlinks, and search (omacom/plain port)"
 id = "sigmaos-plain"
 kind = "component"
 license = "GPL-3.0-or-later"

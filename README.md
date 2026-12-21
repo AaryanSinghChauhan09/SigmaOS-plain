@@ -1,7 +1,5 @@
 # Sigmaos Plain
 
-> SigmaOS component`SIGMAOS_FORK.md`.
-
 ![Plain editing hypr/bindings.lua, its folder's files beside it](docs/plain.png)
 
 Plain is SigmaOS's text editor for config files: the editor you don't have to learn. Ctrl+S saves, Ctrl+Z undoes, Ctrl+F finds, and the window closes like any other. It follows SigmaOS's theme, font and language, colors Lua, hyprlang/INI, TOML, JSON, YAML, shell and CSS in the theme's palette, and keeps to one window and one file, with the folder's files beside it when you want them.

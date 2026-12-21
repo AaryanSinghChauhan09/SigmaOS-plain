@@ -1,6 +1,6 @@
 # SigmaOS-plain
 
-Plaintext notes vault — tags, wiki-links, backlinks, and search (omacom/plain port).
+Plaintext notes vault — tags, wiki-links, backlinks, and search.
 
 ## Overview
 

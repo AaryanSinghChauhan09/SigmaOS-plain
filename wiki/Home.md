@@ -4,7 +4,7 @@ Plaintext notes vault — tags, wiki-links, backlinks, and search.
 
 ## Overview
 
-`SigmaOS-plain` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-plain` — Plaintext notes vault for SigmaOS — tags, wiki-links, backlinks, and search. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

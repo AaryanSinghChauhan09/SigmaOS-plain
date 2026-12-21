@@ -3,7 +3,7 @@ name = "sigmaos-plain"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS component: SigmaOS-plain"
+description = "Plaintext notes vault for SigmaOS â tags, wiki-links, backlinks, and search"
 [[bin]]
 name = "sigmaos-plain"
 path = "src/main.rs"

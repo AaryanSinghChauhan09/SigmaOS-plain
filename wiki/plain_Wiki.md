@@ -1,6 +1,6 @@
 # SigmaOS-plain Component Wiki
 
-SigmaOS SigmaOS-plain component
+Plaintext notes vault for SigmaOS — tags, wiki-links, backlinks, and search
 
 ## Overview
 

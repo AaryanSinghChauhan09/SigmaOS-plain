@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Plaintext notes vault (omacom/plain port) — tags, wiki-links, backlinks, search
+- **Description:** Plaintext notes vault for SigmaOS — tags, wiki-links, backlinks, and search
 - **Working State:** **Implemented (Tests Missing/Unverified)**
 - **Component Metadata:** Name `plain` · Version `0.1.0` · Kind `component` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

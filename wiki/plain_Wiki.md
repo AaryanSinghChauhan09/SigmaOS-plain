@@ -6,7 +6,7 @@ Plaintext notes vault for SigmaOS — tags, wiki-links, backlinks, and search
 
 SigmaOS-plain is a SigmaOS component. **Kind:** component · **Category:** sigmaos
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-plain`
 
 **Depends on:** (none)
 

@@ -1,5 +1,5 @@
 [component]
-name = "plain"
+name = "SigmaOS-plain"
 description = "Plaintext notes vault for SigmaOS — tags, wiki-links, backlinks, and search"
 id = "sigmaos-plain"
 kind = "component"

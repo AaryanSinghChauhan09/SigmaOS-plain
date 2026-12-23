@@ -11,8 +11,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust — 1 source file(s), ~50 LOC + 1 shell script(s), ~79 LOC
 - **Language:** rust · **Maturity:** implemented
 - **Tests:** `tests/` present · **CI workflows:** 3
-- **Last commit:** chore: ignore cargo target/ build directory (2026-12-22)
-- **Working tree:** 3 uncommitted change(s)
+- **Last commit:** docs: align README license with GPL-3.0-or-later LICENSE (2026-12-23)
+- **Working tree:** clean
 
 ## Connection status
 

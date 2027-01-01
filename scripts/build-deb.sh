@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: Plaintext notes vault for SigmaOS — tags, wiki-links, backlinks, and search
- Plaintext notes vault for SigmaOS — tags, wiki-links, backlinks, and search
+ SigmaOS component: Plaintext notes vault for SigmaOS — tags, wiki-links, backlinks, and search
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"

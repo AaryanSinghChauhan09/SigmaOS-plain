@@ -1,6 +1,7 @@
 ## SigmaOS-plain
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-plain — Development Plan
 - [plain_Wiki](plain_Wiki.md) — SigmaOS-plain Component Wiki
 
 ## Fleet

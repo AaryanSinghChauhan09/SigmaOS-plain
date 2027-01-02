@@ -1,0 +1,1 @@
+**SigmaOS-plain** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-plain) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-plain/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)
